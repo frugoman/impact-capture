@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Keep a Brag Document Engineers Actually Use</title>
+<meta name="description" content="A brag document only works if you capture the unglamorous work at the time: unblocking, reviews, influence. A practical format, a habit that sticks, and how to turn it into a self-review.">
+<link rel="canonical" href="https://impactcapture.frusoft.dev/guides/brag-document/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Impact Capture">
+<meta property="og:title" content="How to Keep a Brag Document Engineers Actually Use">
+<meta property="og:description" content="Capture the work git doesn't see, in the moment, and turn it into review evidence.">
+<meta property="og:url" content="https://impactcapture.frusoft.dev/guides/brag-document/">
+<meta property="og:image" content="https://impactcapture.frusoft.dev/assets/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Keep a Brag Document Engineers Actually Use">
+<meta name="twitter:description" content="Capture the work git doesn't see, in the moment, and turn it into review evidence.">
+<meta name="twitter:image" content="https://impactcapture.frusoft.dev/assets/poster.jpg">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"How to Keep a Brag Document Engineers Actually Use","datePublished":"2026-11-09","dateModified":"2026-11-09","author":{"@type":"Person","name":"frugoman","url":"https://github.com/frugoman"},"image":"https://impactcapture.frusoft.dev/assets/poster.jpg","mainEntityOfPage":"https://impactcapture.frusoft.dev/guides/brag-document/"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a brag document?","acceptedAnswer":{"@type":"Answer","text":"A running, private log of what you accomplished at work (projects, impact, mentoring, unblocking others) kept so you can write self-reviews, ask for promotion and update your resume from evidence instead of memory."}},
+{"@type":"Question","name":"How often should I update a brag document?","acceptedAnswer":{"@type":"Answer","text":"Capture each item within a day while details are fresh, ideally in under a minute. Do a short monthly pass to add outcomes and links."}},
+{"@type":"Question","name":"Can I use AI to write my self-review from a brag document?","acceptedAnswer":{"@type":"Answer","text":"Yes, as a drafting aid. AI can only organise what you give it, so keep specific dates, outcomes and links in the log, check your employer's AI policy before pasting company details, and rewrite the result in your own voice."}}
+]}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="../../">Impact Capture</a><a href="https://github.com/frugoman/impact-capture">GitHub</a></nav>
+<article>
+<h1>How to keep a brag document engineers actually use</h1>
+<p class="lede">Most brag documents die by February. Not because the idea is bad, but because the work that matters most is the work that leaves no trace, and writing it down feels like a chore. Here is a format and a habit that survive a busy year.</p>
+
+<h2>What a brag document is</h2>
+<p>A brag document is a private, running list of what you did and what it changed. <a href="https://jvns.ca/blog/brag-documents/">Julia Evans popularised the idea</a> for a reason many engineers share: at review time you can't remember the last six months. The document is your evidence for a self-review, a promotion case, a 1:1, or a resume update.</p>
+
+<h2>Why it fails for senior engineers</h2>
+<p>Commits, PRs and tickets already record themselves, so you can reconstruct them later. What you cannot reconstruct is:</p>
+<ul>
+<li>the conversation that unblocked another team,</li>
+<li>the review comment that changed a design,</li>
+<li>the risk you flagged early and the incident that therefore never happened,</li>
+<li>the person you mentored through a hard quarter.</li>
+</ul>
+<p>At senior level and above, this is a large part of the job, and it is exactly what a "list of things I shipped" misses. A brag document that only mirrors git is a worse version of git.</p>
+
+<h2>An entry format that takes under a minute</h2>
+<p>Keep each entry to when, what, and so what. If you can add a link, do. If you can't yet, don't block on it.</p>
+<pre>### 2026-10-02 · #unblocking
+
+Paired with Ana on the flaky checkout test. Found a race in the
+mock server; her team's release no longer waits on a retry loop.
+(PR #4821)</pre>
+<p>A handful of categories is enough, and they should mirror how you're evaluated: unblocking others, influence on decisions, mentoring, risks spotted, delivery. Tagging at capture time makes the end-of-year grouping nearly free.</p>
+
+<h2>Capture at natural breaks, not at the end of the week</h2>
+<p>The weekly "I'll write it up on Friday" ritual fails because by Friday the small things are gone. Two moments work better:</p>
+<ul>
+<li><b>When you come back from time away</b> (lunch, a meeting block, a walk). You just talked to people, so ask yourself: did anything work-related happen?</li>
+<li><b>End of day.</b> One question, one sentence.</li>
+</ul>
+<p>Never mid-flow. Interrupting deep work to log a win makes you resent the log.</p>
+
+<h2>Use plain text you own</h2>
+<p>One Markdown file per day, in a folder you control, outlives any app and any employer's tooling. You can grep it, sync it, put it in a private git repo, or hand the folder to an AI tool. A folder of dated files also makes "show me March to June" trivial.</p>
+
+<h2>A monthly 15-minute pass</h2>
+<p>Once a month, read the entries and add what you didn't know at the time: the outcome, the metric, the link, the kind word from a stakeholder. The note "migrated the job runner" becomes "migrated the job runner; p95 build time dropped from 14 to 9 minutes."</p>
+
+<h2>From log to self-review</h2>
+<ol>
+<li>Export the review period as one Markdown document.</li>
+<li>Group by category, then pick the three to five themes that match your level's expectations.</li>
+<li>For each theme keep the two or three entries with the strongest evidence.</li>
+<li>Write the narrative yourself, then use an AI assistant to tighten it. AI only organises what you give it, so the specifics must already be in the log. Check your employer's policy before pasting internal details into a public tool.</li>
+</ol>
+
+<div class="cta">
+<b>Impact Capture does the capture part for you.</b>
+<p>It is a free, open source macOS menu bar app that asks at natural breaks, takes a typed or spoken sentence, and writes dated Markdown files to a folder you pick. Nothing leaves your Mac.</p>
+<code>brew install --cask frugoman/tap/impact-capture</code>
+<a href="../../">See how it works</a> · <a href="https://github.com/frugoman/homebrew-tap/releases?q=impact-capture">Download</a>
+</div>
+
+<img src="../../assets/export.png" alt="Impact Capture's export window showing a Markdown preview of two weeks of captures" width="1680" height="1160" loading="lazy">
+
+<h2>FAQ</h2>
+<h3>What is a brag document?</h3>
+<p>A running, private log of your accomplishments at work, kept so reviews and promotions rest on evidence instead of memory.</p>
+<h3>How often should I update it?</h3>
+<p>Capture within a day, in under a minute. Add outcomes and links in a short monthly pass.</p>
+<h3>Can AI write my self-review from it?</h3>
+<p>It can draft and tighten, but only from specifics you logged. Rewrite in your own voice.</p>
+</article>
+<footer>Made by <a href="https://github.com/frugoman">@frugoman</a>. <a href="../../">Impact Capture</a> is free and open source for macOS 15 or later.</footer>
+</div>
+</body>
+</html>
