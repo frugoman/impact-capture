@@ -4,7 +4,7 @@ Site: static page in `docs/`, served by GitHub Pages (`main` / `/docs`, CNAME `i
 
 ## Audit (`seo-audit.mjs`)
 - Before (2026-11-09): **10/21**. Missing: canonical, JSON-LD, SoftwareApplication, robots.txt, sitemap.xml, guides.
-- After (local files, re-run once deployed): expected 15-16/21. Not applicable: hreflang (no /es/), apple-itunes-app and App Store link (macOS, Homebrew/GitHub distribution). Remaining honest gap: OG image is 800x420 (poster.jpg); a 1200x630 version would be better.
+- After (live, 2026-11-09): **18/21**. Remaining failures (hreflang, apple-itunes-app, App Store link) do not apply: no /es/, macOS app distributed via Homebrew. OG image is 800x420; a 1200x630 version would be better.
 
 ## Demand (WebSearch, 2026-11-09, qualitative: no GSC data yet)
 Real, steady topic: "brag document" / "brag doc" (Julia Evans' post, HackMD, ClickUp, DEV, Hashnode all rank). Competition is mostly generic templates and PM/HR content; few address *senior engineers' invisible work* or *capturing at the time*. No Mac menu-bar app dedicated to this showed up (closest: Done, Briefly, AccomplishMint, all iOS or generic). Demand is modest and niche; this is a small, honest opportunity, not a growth engine.
