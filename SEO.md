@@ -22,3 +22,9 @@ Do not write more until Search Console (Domain property `sc-domain:frusoft.dev`)
 ## Notes
 - The guide is a draft for Nico's review before merging to `main` (a push to `main` redeploys Pages).
 - The guide quotes no metrics from the app; verify the "ask at natural breaks" claims match the shipping version (taken from README).
+
+## Analytics
+- GA4 measurement ID `G-63X2MQ10D2`, loaded via `docs/analytics.js` (unchanged copy of the playbook's `site-analytics.js`) on `/`, the guide and the 404. Consent Mode v2, default denied; banner Accept/Decline; Do Not Track sends nothing.
+- Events: `page_view`, `cta_click` (download buttons carry `data-cta="download"`), `guide_read` (50% scroll on guides). No App Store link exists (macOS, Homebrew/GitHub), so no `pt`/`ct` campaign tokens. JSON-LD `downloadUrl` left untagged.
+- The home page privacy block now says the app has no telemetry and that the website uses consented analytics. No separate privacy page exists.
+- Reading data: see playbook `reference/analytics.md`.
