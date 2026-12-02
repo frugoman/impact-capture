@@ -28,3 +28,6 @@ Do not write more until Search Console (Domain property `sc-domain:frusoft.dev`)
 - Events: `page_view`, `cta_click` (download buttons carry `data-cta="download"`), `guide_read` (50% scroll on guides). No App Store link exists (macOS, Homebrew/GitHub), so no `pt`/`ct` campaign tokens. JSON-LD `downloadUrl` left untagged.
 - The home page privacy block now says the app has no telemetry and that the website uses consented analytics. No separate privacy page exists.
 - Reading data: see playbook `reference/analytics.md`.
+
+## llms.txt
+`docs/llms.txt` is generated from sitemap.xml (served at /llms.txt). Regenerate after each new guide: `node ~/.claude/skills/frusoft-playbook/scripts/llms-txt.mjs --dir docs --host impactcapture.frusoft.dev --name "Impact Capture" --summary "<1-2 sentences>" [--about "<paragraph>"]`, then commit it.

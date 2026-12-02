@@ -1,0 +1,12 @@
+# Impact Capture
+
+> Impact Capture is a free, open-source macOS menu-bar app that asks, at natural breaks, what work you did that git does not see, and saves each answer as plain Markdown. Made by Frusoft.
+
+It checks in when you return to your Mac after time away and once at the end of the day, takes a typed or voice note (speech is transcribed on your Mac), and appends it to one Markdown file per day in a folder you choose. Captures can be tagged (for example unblocking, influence, mentoring, risk spotted) and exported for a performance review. Requires macOS 15 or later. The app has no telemetry and no account; the website uses anonymous analytics only with consent.
+
+## Main pages
+- [Impact Capture: the work git doesn't see](https://impactcapture.frusoft.dev/): A small macOS menu bar app that catches the coffee chats, reviews and unblocks that never make it into a commit, as plain Markdown you own.
+
+## Guides
+- [How to Keep a Brag Document Engineers Actually Use](https://impactcapture.frusoft.dev/guides/brag-document/): A brag document only works if you capture the unglamorous work at the time: unblocking, reviews, influence. A practical format, a habit that sticks, and how to turn it into a self-review.
+- [Performance Review Accomplishments: Examples for Engineers](https://impactcapture.frusoft.dev/guides/performance-review-accomplishments/): How to write performance review accomplishments that land: a simple formula, weak vs strong examples for engineers, and how to show impact without metrics.
