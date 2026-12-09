@@ -10,3 +10,4 @@ It checks in when you return to your Mac after time away and once at the end of 
 ## Guides
 - [How to Keep a Brag Document Engineers Actually Use](https://impactcapture.frusoft.dev/guides/brag-document/): A brag document only works if you capture the unglamorous work at the time: unblocking, reviews, influence. A practical format, a habit that sticks, and how to turn it into a self-review.
 - [Performance Review Accomplishments: Examples for Engineers](https://impactcapture.frusoft.dev/guides/performance-review-accomplishments/): How to write performance review accomplishments that land: a simple formula, weak vs strong examples for engineers, and how to show impact without metrics.
+- [Work Journal Examples: How to Keep a Work Log That Helps](https://impactcapture.frusoft.dev/guides/work-journal/): What to write in a work journal, with example entries for decisions, unblocking, problems and wins, a one-minute daily format and a weekly review habit.
