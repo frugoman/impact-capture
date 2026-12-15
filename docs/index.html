@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --paper: #F0F1F6; --sheet: #FFFFFF; --ink: #14183A; --ink-2: #4F5577; --ink-3: #7E84A1;
+    --paper: #F0F1F6; --sheet: #FFFFFF; --ink: #14183A; --ink-2: #4F5577; --ink-3: #646A89;
     --rule: #D8DBE7; --grid: #C9CDDD; --pen: #3340DB; --hl: #FFDE3B; --on-hl: #14183A;
     --c-collab: #3D8BFF; --c-unblock: #5DBA3B; --c-influence: #8A63FF;
     --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
@@ -39,13 +39,13 @@
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --paper: #0D1020; --sheet: #161A2E; --ink: #EEF0FA; --ink-2: #A4AACB; --ink-3: #6E7499;
+      --paper: #0D1020; --sheet: #161A2E; --ink: #EEF0FA; --ink-2: #A4AACB; --ink-3: #8A90B3;
       --rule: #2A3050; --grid: #222846; --pen: #9AA4FF;
       --shadow: 0 1px 0 rgba(0,0,0,.2), 0 24px 60px -24px rgba(0,0,0,.7);
     }
   }
   :root[data-theme="dark"] {
-    --paper: #0D1020; --sheet: #161A2E; --ink: #EEF0FA; --ink-2: #A4AACB; --ink-3: #6E7499;
+    --paper: #0D1020; --sheet: #161A2E; --ink: #EEF0FA; --ink-2: #A4AACB; --ink-3: #8A90B3;
     --rule: #2A3050; --grid: #222846; --pen: #9AA4FF;
     --shadow: 0 1px 0 rgba(0,0,0,.2), 0 24px 60px -24px rgba(0,0,0,.7);
   }
@@ -231,13 +231,13 @@
       <h1>The work git doesn't see.</h1>
       <p class="lede">The coffee chat that unblocked a team. The review comment that changed a design. The risk you called early. Impact Capture catches it from your Mac's menu bar, as plain Markdown, so review season isn't guesswork.</p>
       <div class="install">
-        <code id="brew">brew install --cask frugoman/tap/impact-capture</code>
+        <code id="brew" tabindex="0">brew install --cask frugoman/tap/impact-capture</code>
         <button class="copy" type="button" data-cta="download" data-copy="brew">Copy</button>
       </div>
       <div class="alt">Free and open source. macOS 15 or later. Or <a data-cta="download" href="https://github.com/frugoman/homebrew-tap/releases?q=impact-capture">download the app</a>.</div>
     </div>
 
-    <div class="stage" role="img" aria-label="Animation: a git log of the day's commits. Between them, the work git doesn't record (a coffee chat, unblocking a teammate, a design review) branches off, gets highlighted, and is written into today's Markdown file.">
+    <div class="stage" role="figure" aria-label="Animation: a git log of the day's commits. Between them, the work git doesn't record (a coffee chat, unblocking a teammate, a design review) branches off, gets highlighted, and is written into today's Markdown file.">
       <div class="stage-bar" aria-hidden="true"><i></i><i></i><i></i><span>git log --graph --since=today</span></div>
       <button class="replay" type="button" hidden>Replay</button>
       <div class="graph" aria-hidden="true">
@@ -343,7 +343,7 @@ split the migration into two PRs.</pre>
     <h2>Start your log today.</h2>
     <p class="sub">Setup takes a minute: pick a folder, choose how often it may check in, set your shortcuts.</p>
     <div class="install">
-      <code id="brew2">brew install --cask frugoman/tap/impact-capture</code>
+      <code id="brew2" tabindex="0">brew install --cask frugoman/tap/impact-capture</code>
       <button class="copy" type="button" data-cta="download" data-copy="brew2">Copy</button>
     </div>
   </div>
