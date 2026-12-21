@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Review Examples for Engineers: Answers That Work</title>
+<meta name="description" content="Self-review examples for software engineers: sample answers on accomplishments, growth areas, goals and collaboration, and how to write yours.">
+<link rel="canonical" href="https://impactcapture.frusoft.dev/guides/self-review-examples/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Impact Capture">
+<meta property="og:title" content="Self-Review Examples for Engineers: Answers That Work">
+<meta property="og:description" content="Sample answers to the usual self-review questions, weak vs strong, and a way to write yours from notes.">
+<meta property="og:url" content="https://impactcapture.frusoft.dev/guides/self-review-examples/">
+<meta property="og:image" content="https://impactcapture.frusoft.dev/assets/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Self-Review Examples for Engineers: Answers That Work">
+<meta name="twitter:description" content="Sample answers to the usual self-review questions, weak vs strong, and a way to write yours from notes.">
+<meta name="twitter:image" content="https://impactcapture.frusoft.dev/assets/poster.jpg">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Self-Review Examples for Engineers: Answers That Work","datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@type":"Person","name":"frugoman","url":"https://github.com/frugoman"},"image":"https://impactcapture.frusoft.dev/assets/poster.jpg","mainEntityOfPage":"https://impactcapture.frusoft.dev/guides/self-review-examples/"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What should I write in a self-review?","acceptedAnswer":{"@type":"Answer","text":"Answer each question on the form with specific examples from the period: what you did, what changed because of it, and where the evidence is. Cover your main accomplishments, one or two honest growth areas, how you worked with others, and concrete goals for the next period. Use the themes of your company's career ladder as your structure."}},
+{"@type":"Question","name":"How long should a self-review be?","acceptedAnswer":{"@type":"Answer","text":"Long enough to give two or three specific examples per question, short enough that a manager reading a dozen of them can see your point in the first sentence of each answer. A few short paragraphs per question is usually plenty; if your company gives a word limit, follow it."}},
+{"@type":"Question","name":"How do I write about weaknesses in a self-review?","acceptedAnswer":{"@type":"Answer","text":"Pick one or two real growth areas, describe a specific moment where it showed, say what you have already changed, and say what you will do next. Avoid disguised strengths like 'I work too hard', and avoid listing so many weaknesses that they become the story of your review."}},
+{"@type":"Question","name":"Should I rate myself high or low in a self-review?","acceptedAnswer":{"@type":"Answer","text":"Rate yourself where your evidence puts you against your level's expectations. Underrating yourself rarely reads as modesty in calibration; it gives your manager less to argue with. Overrating without evidence costs credibility. Let the examples carry the rating."}}
+]},
+{"@type":"SoftwareApplication","name":"Impact Capture","operatingSystem":"macOS 15 or later","applicationCategory":"ProductivityApplication","url":"https://impactcapture.frusoft.dev/","downloadUrl":"https://github.com/frugoman/homebrew-tap/releases?q=impact-capture","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="../../">Impact Capture</a><a href="https://github.com/frugoman/impact-capture">GitHub</a></nav>
+<article>
+<h1>Self-review examples for engineers: answers that work</h1>
+<p class="lede">A good self-review answers each question on the form with specific examples: what you did, what changed because of it, and where someone could check. Below are sample answers to the questions most review forms ask in some version, each with a weak and a stronger draft, plus a way to write yours in an afternoon instead of a week.</p>
+
+<h2>Before you write: three things to gather</h2>
+<ol>
+<li><b>The form itself.</b> Read every question first. Many forms ask four things in different words: what you accomplished, where you can grow, how you worked with others, and what you want next.</li>
+<li><b>Your level's expectations.</b> The career ladder or level guide is what your manager and the calibration group compare you against. Its headings make the best structure for your answers.</li>
+<li><b>Your raw material.</b> Merged PRs, design docs, tickets, incident notes, kudos in chat, and any notes you kept. If you kept a <a href="../work-journal/">work journal</a> or a <a href="../brag-document/">brag document</a>, this step takes minutes. If not, start with your calendar and sent messages for the period.</li>
+</ol>
+
+<h2>The pattern behind every good answer</h2>
+<p>Each answer should hold up to the question "so what?". A reliable shape is: <b>claim, example, outcome, evidence</b>. One sentence that says what the example shows, then the example with its result and a pointer to where it's recorded. The <a href="../performance-review-accomplishments/">performance review accomplishments</a> guide goes deeper on phrasing single accomplishments; this page is about the whole review.</p>
+<p>The examples below are illustrative, not from a real person or company. Swap in your own facts; never invent numbers you can't back up.</p>
+
+<h2>"What were your key accomplishments?"</h2>
+<p><b>Weak:</b></p>
+<pre>I worked on the checkout redesign, fixed a lot of bugs, did code
+reviews and helped the team hit our goals this half.</pre>
+<p><b>Stronger:</b></p>
+<pre>My biggest contribution this half was getting the checkout
+redesign out without a payments outage. I split the migration
+into three releases behind a flag, which let us roll back the
+second one in minutes when card errors rose (incident note,
+12 May). The full rollout finished two weeks after the date
+we planned, and support tickets about checkout went down
+afterwards (support dashboard, June vs March).
+
+I also took over the flaky-test backlog nobody owned: fixed or
+deleted the 14 worst offenders and wrote the "quarantine, then
+fix" policy the team now follows (doc linked).</pre>
+<p>Why it works: it leads with the outcome, names the decisions that were yours, admits the slip instead of hiding it, and points to where the reader can check. Two or three of these beat a list of ten tasks.</p>
+
+<h2>"What could you improve? Where did you fall short?"</h2>
+<p><b>Weak:</b></p>
+<pre>Sometimes I care too much about quality and take on too much.</pre>
+<p><b>Stronger:</b></p>
+<pre>I said yes to too many review requests in Q2 and my own project
+slipped by about a week as a result. Since July I block two
+mornings a week for focus work and I've asked Sam to route
+reviews through the team rota instead of to me directly. Next
+half I want to delegate the search-index work instead of
+picking it up myself, and I'll check in on that with you
+monthly.</pre>
+<p>Why it works: one real growth area, a specific moment where it cost something, what you already changed, and how you'll know it's better. Managers usually already know your weak spots; showing that you see them too is what reads as maturity. Disguised strengths read as evasion.</p>
+
+<h2>"How did you collaborate with or help others?"</h2>
+<p>This is the question engineers underserve most, because the work behind it rarely leaves a trace in Git or Jira.</p>
+<p><b>Weak:</b></p>
+<pre>I'm a good team player and always happy to help.</pre>
+<p><b>Stronger:</b></p>
+<pre>I mentored Lin through her first on-call rotation: we did a
+dry run of the runbook together and she handled her first two
+pages on her own. In the API design review for the partner
+integration I pushed for versioning from day one; the partner
+team adopted it and it saved a breaking change in October.
+I also paired with the mobile team for a week to unblock their
+login migration, which was holding up their release.</pre>
+<p>If you didn't write these moments down at the time, search chat for your own name plus "thanks", look at which docs you commented on, and check which meetings you were invited to that weren't your team's.</p>
+
+<h2>"What are your goals for the next period?"</h2>
+<p><b>Weak:</b></p>
+<pre>Keep learning and grow as an engineer.</pre>
+<p><b>Stronger:</b></p>
+<pre>1. Lead the design and rollout of the notifications rewrite
+   end to end, including the plan for the old service.
+2. Write the on-call guide for the payments service so a new
+   joiner can take a shift without shadowing for a month.
+3. Present one technical talk at the engineering all-hands.
+These map to the "technical leadership" and "multiplier"
+expectations for the next level.</pre>
+<p>Good goals are concrete enough that you and your manager will agree, six months from now, whether they happened. Tying them to the next level's expectations turns the review into a promotion conversation.</p>
+
+<h2>"How did you show our values?"</h2>
+<p>Many companies ask a version of this. Treat each value as a heading and give one example under it, using the same pattern. Repeating the value's wording without an example says nothing; one concrete story per value says a lot.</p>
+<pre>Ownership: when the nightly export failed during my vacation
+cover week, I traced it to a schema change in another team's
+service, fixed our side, and wrote up the contract we now test
+against (postmortem linked).</pre>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><b>Recency bias.</b> Only the last six weeks make it in because that's what you remember. Go back through the whole period month by month.</li>
+<li><b>"We" everywhere.</b> Credit the team, but say what <i>your</i> part was. Reviewers are assessing you.</li>
+<li><b>Changelogs.</b> A list of tickets tells the reader what you were assigned, not what you changed.</li>
+<li><b>Invisible work left out.</b> Reviews, mentoring, unblocking and risk spotted early are often exactly what the next level asks for.</li>
+<li><b>Surprises.</b> A self-review is a bad place to raise a problem for the first time. Bring it up in a 1:1 before.</li>
+</ul>
+
+<h2>Write it in an afternoon</h2>
+<ol>
+<li>Dump everything from your notes, PRs and calendar into one document, one line per item. Don't filter yet.</li>
+<li>Sort the lines under the headings of your career ladder. Delete what fits nowhere.</li>
+<li>Under each heading keep the two or three items with the clearest outcome and evidence.</li>
+<li>Write each answer as claim, example, outcome, evidence. Lead with the outcome.</li>
+<li>Read it as your manager will: could they repeat your top three contributions to someone else after one read? If not, cut.</li>
+<li>If you use an AI assistant to help with wording, give it your specifics and rewrite the result in your own voice. Check your company's policy before pasting internal details into an external tool.</li>
+</ol>
+
+<div class="cta">
+<b>Have the examples ready before review season.</b>
+<p>Impact Capture is a free, open source macOS menu bar app. When you come back to your Mac after time away and once at the end of the day, it asks a short question like "Did you help someone get unstuck today?". You answer with a typed or spoken sentence (speech is transcribed on your Mac), tag it if you like, and it appends the entry to one Markdown file per day in a folder you pick. At review time, export the last 90 days or this half as one document, or copy the ready-made AI prompt from Settings and point your own assistant at the folder. Nothing leaves your Mac.</p>
+<code data-cta="download">brew install --cask frugoman/tap/impact-capture</code>
+<a href="../../">See how it works</a> · <a data-cta="download" href="https://github.com/frugoman/homebrew-tap/releases?q=impact-capture">Download</a>
+</div>
+
+<img src="../../assets/checkin-ask.png" alt="An Impact Capture check-in: You were away 25 min. Did you talk to anyone about work? with buttons Not now, No and Yes, log it" width="920" height="340" loading="lazy">
+
+<h2>FAQ</h2>
+<h3>What should I write in a self-review?</h3>
+<p>Specific examples for each question on the form: what you did, what changed, and where the evidence is. Cover accomplishments, one or two honest growth areas, collaboration, and concrete goals, structured by your career ladder.</p>
+<h3>How long should a self-review be?</h3>
+<p>Two or three specific examples per question, with the point in the first sentence of each answer. Follow any word limit your company sets.</p>
+<h3>How do I write about weaknesses?</h3>
+<p>One or two real ones, a moment where each showed, what you already changed and what you'll do next. Skip disguised strengths.</p>
+<h3>Should I rate myself high or low?</h3>
+<p>Where your evidence puts you against your level's expectations. Underrating gives your manager less to argue with; overrating without evidence costs credibility.</p>
+
+<p>Related: <a href="../performance-review-accomplishments/">Performance review accomplishments: examples for engineers</a> · <a href="../brag-document/">How to keep a brag document engineers actually use</a> · <a href="../work-journal/">Work journal examples</a>.</p>
+</article>
+<footer>Made by <a href="https://github.com/frugoman">@frugoman</a>. <a href="../../">Impact Capture</a> is free and open source for macOS 15 or later.</footer>
+</div>
+<script defer src="/analytics.js" data-mid="G-63X2MQ10D2"></script>
+</body>
+</html>
